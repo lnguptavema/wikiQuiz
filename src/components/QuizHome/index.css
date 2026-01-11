@@ -1,0 +1,17 @@
+.submitButton {
+  background-color: aqua;
+  border: 0px solid;
+  cursor: pointer;
+  outline: none;
+  height: 7vh;
+  border-radius: 10px;
+  width: 10vw;
+  margin: 10px;
+}
+.UrlInput {
+  width: 30vw;
+  height: 5vh;
+}
+.mainContainerHome {
+  text-align: center;
+}
